@@ -44,6 +44,10 @@ When no key is set the default *Red Hat Demo Platform* branding is used.
 | `summit`
 | `src/img/logo-summit.svg`
 | Red Hat Summit
+
+| `rh1`
+| `src/img/logo-rh1.svg`
+| Red Hat One
 |===
 
 === Set branding in site.yml
