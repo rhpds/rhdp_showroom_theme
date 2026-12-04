@@ -29,7 +29,7 @@ That single key controls everything:
 * *Link* -- always points to the site root so the user stays inside the iframe.
 * *Alt text* -- looked up automatically from a map in `src/helpers/navbar-logo-alt.js`.
 
-When no key is set the default *Red Hat Demo Platform* branding is used.
+When no key is set the default *Red Hat One* branding is used (this is the `redhat-one-theme-2027` branch; `main` defaults to *Red Hat Demo Platform*).
 
 === Available logos
 
@@ -37,7 +37,11 @@ When no key is set the default *Red Hat Demo Platform* branding is used.
 |===
 | Stem | SVG file | Alt text
 
-| `demo-platform` (default)
+| `redhat-one` (default on this branch)
+| `src/img/logo-redhat-one.svg`
+| Red Hat One
+
+| `demo-platform`
 | `src/img/logo-demo-platform.svg`
 | Red Hat Demo Platform
 
