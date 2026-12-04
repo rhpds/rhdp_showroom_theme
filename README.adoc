@@ -92,7 +92,8 @@ The Handlebars template `src/partials/header-content.hbs` renders the navbar log
 const ALT_TEXT = {
   'demo-platform': 'Red Hat Demo Platform',
   summit: 'Red Hat Summit',
-  connect: 'Red Hat Connect',   // <-- new entry
+  rh1: 'Red Hat One',
+  connect: 'Red Hat Connect',
 }
 ----
 . Rebuild the theme (`npx gulp bundle`) and release.
